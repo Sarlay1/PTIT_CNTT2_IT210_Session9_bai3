@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+    <style>
+        body.light { background: white; color: black; }
+        body.dark { background: black; color: white; }
+    </style>
+</head>
+<body th:class="${theme}">
+
+<h1>Trang chủ</h1>
+<p>Theme hiện tại: <b th:text="${theme}"></b></p>
+
+<form action="/change-theme" method="post">
+    <button name="theme" value="light">Light Mode</button>
+    <button name="theme" value="dark">Dark Mode</button>
+</form>
+
+</body>
+</html>
